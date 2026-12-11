@@ -84,7 +84,7 @@ return render(request, 'myapp/math.html', {
     'error': error
 })
 ## OUTPUT
-<img width="1600" height="901" alt="churn rate" src="https://github.com/user-attachments/assets/c0673486-27bb-49cc-97ae-b5ea58327385" />
+<img width="1600" height="901" alt="churn rate" src="https://github.com/user-attachments/assets/...">
 
 ## RESULT
 
