@@ -84,9 +84,7 @@ return render(request, 'myapp/math.html', {
     'error': error
 })
 ## OUTPUT
-<img width="1600" height="896" alt="CURD jpg" src="https://github.com/user-attachments/assets/99781d34-0ceb-40a8-a256-504081fb5525" />
-
-
+<img width="1600" height="896" alt="curd" src="https://github.com/user-attachments/assets/5ae18193-71db-483f-9a31-48a4b2223e92" />
 
 ## RESULT
 
