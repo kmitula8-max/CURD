@@ -1,5 +1,5 @@
 # EX.No: 03 DEVELOP A DJANGO-BASED CRUD APPLICATION
-## Date:
+## Date:17/10/2026
 ## AIM
 
 To develop a Django-based web application that performs CRUD (Create, Read, Update, and Delete) operations on student records.
@@ -29,7 +29,7 @@ To develop a Django-based web application that performs CRUD (Create, Read, Upda
     <h1 align="center">Churn Rate Calculator</h1>
     <br>
 
-    <h2 align="center">Varnika S S (26013378)</h2>
+    <h2 align="center">Mitula.K (26005747)</h2>
 
     <form method="post">
         {% csrf_token %}
@@ -84,7 +84,7 @@ return render(request, 'myapp/math.html', {
     'error': error
 })
 ## OUTPUT
-<img width="1600" height="896" alt="curd" src="https://github.com/user-attachments/assets/5ae18193-71db-483f-9a31-48a4b2223e92" />
+<img width="1600" height="901" alt="churn rate" src="https://github.com/user-attachments/assets/c0673486-27bb-49cc-97ae-b5ea58327385" />
 
 ## RESULT
 
