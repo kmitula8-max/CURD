@@ -1,4 +1,4 @@
-# EX.No: 03 DEVELOP A DJANGO-BASED CRUD APPLICATION
+<img width="1671" height="941" alt="image" src="https://github.com/user-attachments/assets/97d580b0-07cf-4ccc-a64b-373779f042d4" /># EX.No: 03 DEVELOP A DJANGO-BASED CRUD APPLICATION
 ## Date:17/10/2026
 ## AIM
 
@@ -84,7 +84,9 @@ return render(request, 'myapp/math.html', {
     'error': error
 })
 ## OUTPUT
-<img width="1600" height="901" alt="WhatsApp Image 2026-12-11 at 22 29 00" src="https://github.com/user-attachments/assets/636d3ec4-9367-4596-9160-0af9e40d9a11" />
+<img width="1600" height="901" alt="Image 2026-12-11 at 22 29 00" src="https://github.com/user-attachments/assets/f246c8e0-3238-4465-b0d7-e72e21753111"/img>
+
+
 
 
 ## RESULT
