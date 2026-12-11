@@ -84,10 +84,10 @@ return render(request, 'myapp/math.html', {
     'error': error
 })
 ## OUTPUT
-<img width="1600" height="901" alt="churn rate" src="https://github.com/user-attachments/assets/...">
+<img src=""C:\Users\acer\Downloads\Churn Rate Calculator in VS Code.png">
+
 
 ## RESULT
-
 A Django-based CRUD web application was successfully developed to perform Create, Read, Update, and Delete operations on student records using SQLite as the backend database.
 
 
