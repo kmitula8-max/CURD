@@ -84,7 +84,7 @@ return render(request, 'myapp/math.html', {
     'error': error
 })
 ## OUTPUT
-<img src=""C:\Users\acer\Downloads\Churn Rate Calculator in VS Code.png">
+<img width="1600" height="901" alt="WhatsApp Image 2026-12-11 at 22 29 00" src="https://github.com/user-attachments/assets/636d3ec4-9367-4596-9160-0af9e40d9a11" />
 
 
 ## RESULT
