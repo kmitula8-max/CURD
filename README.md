@@ -17,11 +17,74 @@ To develop a Django-based web application that performs CRUD (Create, Read, Upda
 9. Design the HTML page with separate forms/buttons for Add, View, Update, and Delete operations.
 10. Run the Django development server and perform all CRUD operations through the web browser.
 
-## PROGRAM
+## HTML PROGRAM
+```
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FWAD Project</title>
+</head>
+<body>
 
+    <h1 align="center">Churn Rate Calculator</h1>
+    <br>
 
+    <h2 align="center">Varnika S S (26013378)</h2>
 
+    <form method="post">
+        {% csrf_token %}
+
+        <label>Initial Customers Count:</label>
+        <input type="number" name="InitCust" value="{{ICC}}">
+        <br><br>
+
+        <label>Customers Lost Count:</label>
+        <input type="number" name="CustLost" value="{{CLC}}">
+        <br><br>
+
+        <input type="submit" value="Calculate">
+        <br><br>
+
+        <label><b>Churn Rate:</b></label>
+        <input type="text" value="{{churn_rate}}" readonly>
+    </form>
+
+</body>
+</html>
+```
+## PYTHON CODE
+```
+ICC = ''
+CLC = ''
+churn_rate = ''
+error = ''
+
+if request.method == 'POST':
+
+    try:
+        ICC = int(request.POST.get('InitCust', '0'))
+        CLC = int(request.POST.get('CustLost', '0'))
+
+        if ICC > 0 and 0 <= CLC <= ICC:
+            churn_rate = round((CLC * 100) / ICC, 2)
+            print("Customers Lost Count =", CLC)
+            print("Initial Customers Count =", ICC)
+            print("Churn Rate =", churn_rate)
+
+        else:
+            error = "Enter valid customer counts."
+
+    except ValueError:
+        error = "Enter valid numbers."
+
+return render(request, 'myapp/math.html', {
+    'ICC': ICC,
+    'CLC': CLC,
+    'churn_rate': churn_rate,
+    'error': error
+})
 ## OUTPUT
+<img width="1600" height="901" alt="Image 2026-12-11 at 22 29 00" src="https://github.com/user-attachments/assets/9be42021-ef46-4255-8a4d-0a4bc13847c6" />
 
 
 
