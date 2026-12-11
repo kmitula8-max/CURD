@@ -84,7 +84,7 @@ return render(request, 'myapp/math.html', {
     'error': error
 })
 ## OUTPUT
-<img width="1600" height="901" alt="Image 2026-12-11 at 22 29 00" src="https://github.com/user-attachments/assets/9be42021-ef46-4255-8a4d-0a4bc13847c6" />
+<img width="1600" height="901" alt="Image 2026-12-11 at 22 29 00" src="https://github.com/user-attachments/assets/1c44f12f-5174-444b-b648-0754d5932623"/>
 
 
 
